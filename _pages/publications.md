@@ -15,3 +15,9 @@ nav_link: /#publications
 {% bibliography %}
 
 </div>
+
+<div class="section-divider"></div>
+
+<h2 id="under-review">Article Under Review</h2>
+
+{% include under_review.liquid %}

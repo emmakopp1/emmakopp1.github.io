@@ -82,24 +82,26 @@ layout: default
     {% endif %}
 
     <!-- Selected papers -->
-    {% if page.selected_papers %}
-      <div class="section-box">
-        <h2 id="publications">
-          <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Publications</a>
-        </h2>
-        {% include selected_papers.liquid %}
-      </div>
-    {% endif %}
+    <div id="publications">
+      {% if page.selected_papers %}
+        <div class="section-box">
+          <h2>
+            <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Publications</a>
+          </h2>
+          {% include selected_papers.liquid %}
+        </div>
+      {% endif %}
 
-    <div class="section-divider"></div>
+      <div class="section-divider"></div>
 
-    <!-- Articles under review -->
-    {% if page.selected_talks %}
-      <div class="section-box">
-        <h2 id="selected-talks">Article Under Review</h2>
-        {% include under_review.liquid %}
-      </div>
-    {% endif %}
+      <!-- Articles under review -->
+      {% if page.under_review %}
+        <div class="section-box">
+          <h2 id="under-review">Article Under Review</h2>
+          {% include under_review.liquid %}
+        </div>
+      {% endif %}
+    </div>
 
     <!-- Social -->
     {% if page.social %}

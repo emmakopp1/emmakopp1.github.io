@@ -15,7 +15,7 @@ intro_text: "Hi! I'm a 3rd year PhD student in Statistics at the CEREMADE lab at
 about_me_text: "<div style='text-align: justify;'>My academic journey started in Paris doing a mathematic bachelor followed by a statistics and a computer science master. During my PhD I had the chance to work in London at Imperial with my PhD director, at the University of Edinburgh with Grégoire Clarte and with Francesca Panero at la Sapienza University.</div>"
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-selected_talks: true # includes a list of talks
+under_review: true # includes a list of papers under review
 social: true # includes social icons at the bottom of the page
 
 announcements:
