@@ -93,13 +93,11 @@ layout: default
 
     <div class="section-divider"></div>
 
-    <!-- Talks -->
+    <!-- Articles under review -->
     {% if page.selected_talks %}
       <div class="section-box">
-        <h2 id="selected-talks">
-          <a href="{{ '/talks/' | relative_url }}" style="color: inherit">Current Project</a>
-        </h2>
-        {% include selected_talks.liquid %}
+        <h2 id="selected-talks">Article Under Review</h2>
+        {% include under_review.liquid %}
       </div>
     {% endif %}
 
