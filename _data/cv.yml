@@ -2,96 +2,96 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
+      value: Emma Kopp
     - name: Languages
-      value: English, German
+      value: French, English
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: PhD in Statistics
+      institution: Université Paris-Dauphine PSL
+      department: Supervised by Robin Ryder and Christian Robert
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
+        - "Reliability of Statistical Modeling Applied to Interdisciplinary Social Sciences"
+
+    - title: Master 2, Artificial Intelligence, Systems and Data (IASD)
+      institution: Université Paris-Dauphine PSL
       description:
-        - Description 1.
-        - Description 2.
+        - Awarded a prAIrie excellence scholarship
+
+    - title: Statistics and Computer Science Master
+      institution: Université Paris-Dauphine PSL / Sorbonne
+
+    - title: Mathematics Bachelor
+      institution: Université Paris-Dauphine PSL
+
+- title: Teaching
+  type: time_table
+  contents:
+    - title: Statistical Modeling
+      institution: Université Paris-Dauphine PSL
+      department: 3rd year, Mathematics Bachelor (MIDO)
+      description:
+        - "2026, 2024 — with Prof. Judith Rousseau"
+        - "2023 — with Prof. Christian Robert"
+
+    - title: Data Project
+      institution: Université Paris-Dauphine PSL
+      department: 1st year, Dual Bachelor in Mathematics and AI
+      description:
+        - "2026 — with Prof. Madalina Olteanu"
+
+    - title: Data Journalism
+      institution: Université Paris-Dauphine PSL
+      department: M1, Institut Pratique du Journalisme
+      description:
+        - "2024, 2023 — with Prof. Robin Ryder"
 
 - title: Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Data Scientist
+      institution: Quantcube Technology
+      year: May 2022 - November 2022
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+        - Nowcasting of economic indicators from alternative big data sources.
+
+    - title: Research Assistant
+      institution: Université Paris 1 Panthéon-Sorbonne
+      department: Under the supervision of François Facchini
+      year: May 2021 - July 2021
       description:
-        - Description 1.
-        - Description 2.
+        - Literature review on the cost of taxation in France.
+        - Contributed to the design of the political economy of public debt course (M2 Public Policy, Sorbonne).
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Doctorat
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: Contrasting modes of cultural evolution Kra-Dai languages and weaving technologies
+      maindescription: Investigates how languages and weaving technologies co-evolved among Kra-Dai peoples in southwest China and southeast Asia, using Bayesian Markov-Chain Monte Carlo methods to compare linguistic and loom phylogenies.
+      department: OSF — August 2024
+      linkitems:
+        - link: https://osf.io/8pz67
+          linkname: html
+
+    - title: Filling survey gaps in food security monitoring with spatio-temporal additive Gaussian process models
+      maindescription: Proposes a spatio-temporal additive Gaussian process model that fills gaps in food security survey data, enabling predictions at finer spatial and temporal resolution than raw survey coverage allows.
+      department: Scientific Reports — 2026
+      linkitems:
+        - link: /assets/pdf/filling_survey_gaps_food_security.pdf
+          linkname: pdf
+
+    - title: Language phylogenies can be trusted up to a time depth of 8,000 years
+      maindescription: Examines the reliability of phylogenetic methods for inferring deep time depths in the evolutionary study of language families.
+      department: En révision pour Proceedings B
 
 - title: Honors and Awards
   type: time_table
   contents:
-    - year: 1921
+    - year: 2024
       items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
+        - Best presentation award, BAYSM conference, Venice
+    - year: 2021
       items:
-        - Max Planck Medal
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+        - prAIrie excellence scholarship, Master 2 IASD, Université Paris-Dauphine PSL
