@@ -380,14 +380,17 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-awarded-a-prairie-excellence-scholarship-for-my-master-2-in-artificial-intelligence-systems-and-data-iasd-at-paris-dauphine-university-marking-my-first-academic-victory",
-          title: 'Awarded a prAIrie excellence scholarship for my Master 2 in Artificial Intelligence, Systems...',
+            },},{id: "news-awarded-a-prairie-excellence-scholarship-for-my-master-2-in-artificial-intelligence-systems-and-data-iasd-at-paris-dauphine-university",
+          title: '🏆 Awarded a prAIrie excellence scholarship for my Master 2 in Artificial Intelligence,...',
           description: "",
-          section: "News",},{id: "news-eating-gelato-in-roma-and-working-at-la-sapienza-as-a-visiting-student-with-francesca-panero-sahoko-ishida-and-rebecca-leygonie",
-          title: 'Eating gelato 🍦 in Roma 🇮🇹 and working at La Sapienza as a...',
+          section: "News",},{id: "news-won-the-award-for-best-presentation-at-the-baysm-conference-in-venice",
+          title: '🏆 Won the award for best presentation at the BAYSM conference in Venice....',
           description: "",
-          section: "News",},{id: "news-back-in-paris-after-spending-25-years-in-paris-traveling-is-real-chance-for-me-it-allows-me-to-discover-new-cultures-and-professional-environments-while-identifying-by-contrast-the-elements-essential-to-my-personal-balance-next-step-writing-the-thesis",
-          title: 'Back in Paris! After spending 25 years in Paris, traveling is real chance...',
+          section: "News",},{id: "news-visiting-at-the-university-of-edinburgh-working-on-abc-methods-applied-to-phylogenetics-with-gregoire-clarte-during-this-visit-i-presented-my-work-on-phylogenetics-applied-to-historical-linguistic-and-cultural-evolution",
+          title: 'Visiting at the University Of Edinburgh working on ABC methods applied to phylogenetics...',
+          description: "",
+          section: "News",},{id: "news-visiting-semester-at-la-sapienza-from-september-to-december-2025-working-on-food-security-with-francesca-panero-sahoko-ishida-and-rebecca-leygonie-during-this-visit-i-gave-two-talks-the-memotef-seminar-a-webinar-for-maps-migration-and-displacement-action-plan-for-sub-saharan-africa-a-project-from-a-unesco-chair",
+          title: 'Visiting semester at La Sapienza from september to december 2025 working on food...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -434,16 +437,6 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
-            },},{id: "teachings-statistical-modelling",
-          title: 'Statistical Modelling',
-          description: "",
-          section: "Teachings",handler: () => {
-              window.location.href = "/teachings/1_example_course/";
-            },},{id: "teachings-introduction-to-probabilities",
-          title: 'Introduction to probabilities',
-          description: "",
-          section: "Teachings",handler: () => {
-              window.location.href = "/teachings/2_probabilistic_course/";
             },},{
         id: 'social-email',
         title: 'email',
