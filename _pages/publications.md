@@ -18,6 +18,6 @@ nav_link: /#publications
 
 <div class="section-divider"></div>
 
-<h2 id="under-review">Article Under Review</h2>
+<h2 id="under-review">Preprint</h2>
 
 {% include under_review.liquid %}
