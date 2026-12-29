@@ -1,6 +1,6 @@
 ---
 layout: page
-title: News
+title: Selected Talks & Awards
 permalink: /news/
 ---
 

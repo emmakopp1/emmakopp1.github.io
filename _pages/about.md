@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD at University Paris-Dauphine
+subtitle: "PhD at University Paris-Dauphine PSL<br><em>Reliability of Statistical Modeling Applied to Interdisciplinary Social Sciences</em>"
 
 profile:
   align: left
@@ -10,7 +10,7 @@ profile:
   image_circular: true # crops the image to make it circular
   more_info:
 
-intro_text: "Hi! I'm a 3rd year PhD student in Statistics at the CEREMADE lab at Paris-Dauphine University, supervised by [Robin Ryder](https://sites.google.com/site/robryd/) and [Christian Robert](https://xianblog.wordpress.com/). My research focuses on Bayesian statistical modelling for complex models with small amounts of data, with applications to interdisciplinary social sciences"
+intro_text: "My PhD is supervised by [Robin Ryder](https://sites.google.com/site/robryd/) and [Christian Robert](https://xianblog.wordpress.com/). Passionate about applied statistics, my work focuses on Bayesian statistical modelling for complex models with small amounts of data, with applications to historical linguistics and health economics."
 
 about_me_text: "<div style='text-align: justify;'>My academic journey started in Paris doing a mathematic bachelor followed by a statistics and a computer science master. During my PhD I had the chance to work in London at Imperial with my PhD director, at the University of Edinburgh with Grégoire Clarte and with Francesca Panero at la Sapienza University.</div>"
 

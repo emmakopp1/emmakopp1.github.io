@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Awarded a [prAIrie](https://www.prairie-psai.fr/) excellence scholarship for my Master 2 in Artificial Intelligence, Systems and Data (IASD) at Paris-Dauphine University, marking my first academic victory.
+🏆 Awarded a [prAIrie](https://www.prairie-psai.fr/) excellence scholarship for my Master 2 in Artificial Intelligence, Systems and Data (IASD) at Paris-Dauphine University.

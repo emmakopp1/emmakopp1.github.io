@@ -5,62 +5,59 @@ title: Teaching
 description:
 nav: true
 nav_order: 6
-horizontal: false
 ---
 
-Here are the courses I taught during my PhD.
+<!-- _pages/teaching.md -->
 
-<!-- pages/teaching.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized teachings -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_teachings = site.teachings | where: "category", category %}
-  {% assign sorted_teachings = categorized_teachings | sort: "importance" %}
-  <!-- Generate cards for each teaching -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_teachings %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
+<div class="publications">
+  <div class="section-box" style="margin-bottom: 2rem;">
+    <h3 style="margin-bottom: 0.25rem;">Statistical Modeling</h3>
+    <p class="text-muted" style="margin-bottom: 0.75rem;">3rd year, Mathematics Bachelor (MIDO), Université Paris-Dauphine PSL</p>
+    <table class="table table-cv">
+      <tbody>
+        <tr>
+          <td style="width: 5rem;"><strong>2026</strong></td>
+          <td>Prof. Judith Rousseau</td>
+        </tr>
+        <tr>
+          <td><strong>2024</strong></td>
+          <td>Prof. Judith Rousseau</td>
+        </tr>
+        <tr>
+          <td><strong>2023</strong></td>
+          <td>Prof. Christian Robert</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_teachings %}
-      {% include projects.liquid %}
-    {% endfor %}
+
+  <div class="section-box" style="margin-bottom: 2rem;">
+    <h3 style="margin-bottom: 0.25rem;">Data Project</h3>
+    <p class="text-muted" style="margin-bottom: 0.75rem;">1st year, Dual Bachelor in Mathematics and AI, Université Paris-Dauphine PSL</p>
+    <table class="table table-cv">
+      <tbody>
+        <tr>
+          <td style="width: 5rem;"><strong>2026</strong></td>
+          <td>Prof. Madalina Olteanu</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
-  {% endif %}
-  {% endfor %}
 
-{% else %}
-
-<!-- Display teachings without categories -->
-
-{% assign sorted_teachings = site.teachings | sort: "importance" %}
-
-  <!-- Generate cards for each teaching -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_teachings %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
+  <div class="section-box">
+    <h3 style="margin-bottom: 0.25rem;">Data Journalism</h3>
+    <p class="text-muted" style="margin-bottom: 0.75rem;">M1, Institut Pratique du Journalisme, Université Paris-Dauphine PSL</p>
+    <table class="table table-cv">
+      <tbody>
+        <tr>
+          <td style="width: 5rem;"><strong>2024</strong></td>
+          <td>Prof. Robin Ryder</td>
+        </tr>
+        <tr>
+          <td><strong>2023</strong></td>
+          <td>Prof. Robin Ryder</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_teachings %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
 </div>
